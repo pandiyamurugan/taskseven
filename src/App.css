@@ -1,38 +1,36 @@
-.App {
-  text-align: center;
-}
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
 
-.App-link {
-  color: #61dafb;
-}
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+*{
+  font-family: "Playwrite DE SAS", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+.More-info{
+        width: 210px;
+       
+    border-radius: 35px;
+    font-size: 18px;
+    background: rgb(96, 40, 11);
+    color: white;
+    font-weight: bold;
+    border: 0;
+    text-transform: uppercase;
+    padding: 20px 0px;
+}
+.modal-cls-btn{
+        position: absolute;
+    bottom: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgb(96, 40, 11)!important;
+    border-radius:50%!important;
+    color:white!important;
+}
+.form-control{
+    background:#d2691eb8!important;
+    border:0!important; 
 }
